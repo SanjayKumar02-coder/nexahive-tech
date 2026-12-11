@@ -7,7 +7,7 @@ window.NEXAHIVE = {
   whatsapp: "917339460318",
 
   // Social links: paste full URLs. Empty ones are not shown anywhere on the site.
-  socials: { linkedin: "", instagram: "", github: "", facebook: "" },
+  socials: { linkedin: "", instagram: "", github: ""},
 
   // Client reviews (Firebase Firestore). Fill both values after the setup steps in README.md.
    firebase: {
