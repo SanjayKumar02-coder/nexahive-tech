@@ -2,7 +2,7 @@
 window.NEXAHIVE = {
   // Contact form: paste your Formspree endpoint (https://formspree.io/f/xxxxxxx) to receive messages by email.
   // While empty, the form opens the visitor's email app with the message pre-filled.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xaejeeap",
   email: "nexahive.tech.group.23@gmail.com",
   whatsapp: "917339460318",
 
