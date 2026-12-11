@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | NEXAHIVE-TECH</title>
+<meta name="description" content="Projects by NEXAHIVE-TECH: Farm2Market, InsightFlow, a live scoreboard platform and more.">
+<meta name="theme-color" content="#04101f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects | NEXAHIVE-TECH">
+<meta property="og:description" content="Projects by NEXAHIVE-TECH: Farm2Market, InsightFlow, a live scoreboard platform and more.">
+<meta property="og:image" content="https://YOUR-DOMAIN.com/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="navbar" id="navbar">
+  <div class="container nav-container">
+    <a href="index.html" class="logo" aria-label="NEXAHIVE-TECH home">
+      <img src="images/logo.webp" alt="" width="32" height="42">
+      <span>NEXAHIVE<span class="accent">-TECH</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="Main">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <p class="crumbs fade-up"><a href="index.html">Home</a> / Projects</p>
+    <h1 class="fade-up">Our <span class="accent">Projects</span></h1>
+    <p class="fade-up delay-1">A look at what we have built and what we are building.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="portfolio-filters fade-up" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+      <button class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+      <button class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid">
+        <article class="portfolio-card fade-up delay-0" data-category="mobile">
+          <div class="project-cover" style="--c1:#0f4d3a;--c2:#05192d"><span class="status ">In progress</span><span class="glyph" aria-hidden="true">🌾</span></div>
+          <div class="project-body">
+            <h3>Farm2Market</h3>
+            <p>Direct-selling platform that connects farmers with buyers. Mobile app with a Flask backend.</p>
+            <div class="chips"><span>Mobile App</span><span>Flask</span><span>REST API</span></div>
+          </div>
+        </article>
+        <article class="portfolio-card fade-up delay-1" data-category="web">
+          <div class="project-cover" style="--c1:#0d3a66;--c2:#05192d"><span class="status live">Live</span><span class="glyph" aria-hidden="true">📊</span></div>
+          <div class="project-body">
+            <h3>InsightFlow</h3>
+            <p>Upload a CSV file and get instant analytics and insights in the browser.</p>
+            <div class="chips"><span>Flask</span><span>Python</span><span>Pandas</span></div>
+          </div>
+        </article>
+        <article class="portfolio-card fade-up delay-2" data-category="design">
+          <div class="project-cover" style="--c1:#3a2a6b;--c2:#05192d"><span class="status live">Live</span><span class="glyph" aria-hidden="true">🏆</span></div>
+          <div class="project-body">
+            <h3>Live Scoreboard Platform</h3>
+            <p>Real-time event management with a live scoreboard that updates for everyone instantly.</p>
+            <div class="chips"><span>React</span><span>Flask-SocketIO</span><span>PostgreSQL</span></div>
+          </div>
+        </article>
+                <article class="portfolio-card fade-up delay-0" data-category="web">
+          <div class="project-cover" style="--c1:#0e5a6b;--c2:#05192d"><span class="status live">Live</span><span class="glyph" aria-hidden="true">🎓</span></div>
+          <div class="project-body">
+            <h3>Student Management System</h3>
+            <p>College ERP with separate logins for super admin, department admin and students. Manages students, staff, attendance, marks, fees and PDF marksheets.</p>
+            <div class="chips"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <article class="portfolio-card fade-up delay-1" data-category="web">
+          <div class="project-cover" style="--c1:#6b2a5a;--c2:#05192d"><span class="status live">Live</span><span class="glyph" aria-hidden="true">🤖</span></div>
+          <div class="project-body">
+            <h3>CraveGPT</h3>
+            <p>Private AI chat assistant with streaming replies, markdown and code blocks, and saved conversation history. Email and Google sign-in. Built with Lovable AI.</p>
+            <div class="chips"><span>Lovable AI</span><span>Streaming Chat</span><span>Google Sign-in</span></div>
+          </div>
+        </article>
+        <article class="portfolio-card fade-up delay-2" data-category="web">
+          <div class="project-cover" style="--c1:#6b3a1a;--c2:#05192d"><span class="status live">Live</span><span class="glyph" aria-hidden="true">🍔</span></div>
+          <div class="project-body">
+            <h3>Food Delivery App</h3>
+            <p>Food delivery website with sign-up and login, menu pages, cart and checkout, online payment and cash on delivery, order status and history, plus restaurant and admin dashboards. Built by the NEXAHIVE-TECH team.</p>
+            <div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>NestJS</span></div>
+          </div>
+        </article>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container cta-box fade-up">
+    <h2>Ready to start your project?</h2>
+    <p>Tell us what you need. We reply within 24 hours with next steps.</p>
+    <a href="contact.html" class="btn btn-light">Start a Project</a>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo.webp" alt="NEXAHIVE-TECH logo" width="42" height="56" loading="lazy">
+      <p>Design. Build. Succeed. Websites, mobile apps and UI/UX from Chennai.</p>
+      <div class="social-links" data-socials></div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="portfolio.html">Projects</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <ul>
+        <li><img src="images/icons/phone.svg" alt=""><a href="tel:+917339460318">+91 73394 60318</a></li>
+        <li><img src="images/icons/email.svg" alt=""><a href="mailto:nexahive.tech.group.23@gmail.com">nexahive.tech.group.23@gmail.com</a></li>
+        <li><img src="images/icons/location.svg" alt=""><span>Tambaram, Chennai, Tamil Nadu, India</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>&copy; <span id="year">2026</span> NEXAHIVE-TECH. All rights reserved.</p></div></div>
+</footer>
+<a class="wa-float" href="https://wa.me/917339460318?text=Hi%20NEXAHIVE-TECH%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="images/icons/whatsapp.svg" alt=""></a>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/reviews.js"></script>
+</body>
+</html>
